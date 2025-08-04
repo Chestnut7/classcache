@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Class Videos</title></head>
+<body>
+  <h2>Available Videos</h2>
+  <ul>
+    {% for v in videos %}
+      <li>
+        <a href="{{ v.url }}">{{ v.filename }}</a><br>
+        <img src="{{ v.qr }}" width="100">
+      </li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
